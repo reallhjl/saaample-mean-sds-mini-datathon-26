@@ -1,0 +1,46 @@
+# core
+jupyter
+nbconvert
+ipykernel
+
+# notebook theme
+pretty-jupyter
+jupyterthemes
+
+# data sets
+pydataset
+nycflights13
+pydytuesday
+pycountry_convert
+countryinfo
+country_converter
+
+# data import
+openpyxl
+xlrd
+requests
+kagglehub
+
+# data manipulation
+numpy
+pandas
+geopandas
+
+# Modeling
+scipy
+scikit-learn
+networkx
+statsmodels
+gurobipy
+torch
+torchvision
+torchaudio
+xgboost
+catboost
+lightgbm
+
+# data visualization
+matplotlib
+seaborn
+plotnine
+plotly
