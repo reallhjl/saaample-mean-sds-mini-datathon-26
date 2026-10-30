@@ -1,46 +1,14 @@
-# core
-jupyter
-nbconvert
-ipykernel
+# Python 3.14 — libraries used by main.ipynb (exact versions)
+numpy==2.5.4
+pandas==3.1.0
+matplotlib==3.11.2
+scipy==1.18.1
+statsmodels==0.15.0
+scikit-learn==1.9.1
+networkx==3.7
+ipython==9.17.1
 
-# notebook theme
-pretty-jupyter
-jupyterthemes
-
-# data sets
-pydataset
-nycflights13
-pydytuesday
-pycountry_convert
-countryinfo
-country_converter
-
-# data import
-openpyxl
-xlrd
-requests
-kagglehub
-
-# data manipulation
-numpy
-pandas
-geopandas
-
-# Modeling
-scipy
-scikit-learn
-networkx
-statsmodels
-gurobipy
-torch
-torchvision
-torchaudio
-xgboost
-catboost
-lightgbm
-
-# data visualization
-matplotlib
-seaborn
-plotnine
-plotly
+# To run and export the notebook
+jupyter==1.1.1
+nbconvert==6.5.4
+ipykernel==7.4.0
